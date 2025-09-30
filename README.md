@@ -1,3 +1,4 @@
 Convert a message into hash:
 
-<img width="620" height="412" alt="preview" src="https://github.com/user-attachments/assets/0e695cdb-1afe-4eeb-b4e7-f6967f67c84e" />
+<img width="625" height="408" alt="image" src="https://github.com/user-attachments/assets/454c4686-3af6-40d5-bde7-f0a7cc2d1064" />
+
