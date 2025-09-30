@@ -42,5 +42,16 @@ tk.Label(hashwindow, bg="gray", text="Hashed output:").pack(pady=5)
 result_label = tk.Label(hashwindow, text="", wraplength=380)
 result_label.pack(pady=5)
 
+# Function to copy result to clipboard
+def copy_to_clipboard():
+    text = result_label.cget("text")  # Get
+    if text: # Without if, clicking the copy button will copy nothing.
+        hashwindow.clipboard_clear()  # Clear
+        hashwindow.clipboard_append(text)  # Add
+        hashwindow.update()  # If program closes then the copy will be lost without this
+
+# Copy button
+tk.Button(hashwindow, text="Copy", command=copy_to_clipboard).pack(pady=5)
+
 # Maintain window being open in the first place
 hashwindow.mainloop()
